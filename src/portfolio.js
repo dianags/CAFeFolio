@@ -308,7 +308,7 @@ const achievementSection = {
       image: require("./assets/images/question_icon.png"),
       imageAlt: "Group 4",
       footerLink: [
-        {name: "Sign-up", url: "https://forms.gle/rx27KjBZVoyskrBg8"},
+        {name: "Sign-up", url: "https://forms.gle/zDXSw6e4F2QYbLGy9"},
       ]
     }
   ],
