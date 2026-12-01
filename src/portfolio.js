@@ -276,7 +276,7 @@ const achievementSection = {
       footerLink: [
         {
           name: "Sign-Up",
-          url: "https://forms.gle/rx27KjBZVoyskrBg8"
+          url: "https://forms.gle/zDXSw6e4F2QYbLGy9"
         },
       ]
     },
@@ -289,7 +289,7 @@ const achievementSection = {
       footerLink: [
         {
           name: "Sign-Up",
-          url: "https://forms.gle/rx27KjBZVoyskrBg8"
+          url: "https://forms.gle/zDXSw6e4F2QYbLGy9"
         }
       ]
     },
@@ -299,7 +299,7 @@ const achievementSection = {
       image: require("./assets/images/calendar_icon.png"),
       imageAlt: "Group 3",
       footerLink: [
-        {name: "Sign-up", url: "https://forms.gle/rx27KjBZVoyskrBg8"},
+        {name: "Sign-up", url: "https://forms.gle/zDXSw6e4F2QYbLGy9"},
       ]
     },
     {
