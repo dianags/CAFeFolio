@@ -260,8 +260,8 @@ const achievementSection = {
       imageAlt: "Google Code-In Logo",
       footerLink: [
         {
-          name: "Sign-Up",
-          url: "https://forms.gle/zDXSw6e4F2QYbLGy9"
+          name: "Closed",
+          url: ""
         },
       ]
     },
@@ -283,15 +283,6 @@ const achievementSection = {
       subtitle: "🌅 Thursday, December 10th (9am - 12pm)",
       image: require("./assets/images/calendar_icon.png"),
       imageAlt: "Group 3",
-      footerLink: [
-        {name: "Sign-up", url: "https://forms.gle/zDXSw6e4F2QYbLGy9"},
-      ]
-    },
-    {
-      title: "Group 4",
-      subtitle: "TENTATIVE: 🌅 Wednesday, December 9th (9am - 12pm)",
-      image: require("./assets/images/question_icon.png"),
-      imageAlt: "Group 4",
       footerLink: [
         {name: "Sign-up", url: "https://forms.gle/zDXSw6e4F2QYbLGy9"},
       ]
