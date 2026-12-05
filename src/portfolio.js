@@ -28,7 +28,7 @@ const greeting = {
     " feedback.",
     <br key="2" />,
     <br key="3" />,
-    "We are currently recruiting focus group participants!",
+    "Recruitment for our current focus groups is now closed. Stay tuned for future sessions!",
     <br key="4" />,
     <span
       key="5"

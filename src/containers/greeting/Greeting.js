@@ -40,12 +40,7 @@ export default function Greeting() {
               <SocialMedia />
               <div className="button-greeting-div">
                 <Button text="Contact us" href="#contact" />
-                <Button
-                  text="Sign-up"
-                  newTab={true}
-                  href="https://forms.gle/rx27KjBZVoyskrBg8"
-                />
-                <Button text="See open groups" href="#sessions" />
+                <Button text="See groups" href="#sessions" />
               </div>
             </div>
           </div>
