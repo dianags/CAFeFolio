@@ -273,8 +273,8 @@ const achievementSection = {
       imageAlt: "Google Assistant Action Logo",
       footerLink: [
         {
-          name: "Sign-Up",
-          url: "https://forms.gle/zDXSw6e4F2QYbLGy9"
+          name: "Closed",
+          url: ""
         }
       ]
     },
