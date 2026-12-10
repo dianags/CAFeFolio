@@ -284,7 +284,7 @@ const achievementSection = {
       image: require("./assets/images/calendar_icon.png"),
       imageAlt: "Group 3",
       footerLink: [
-        {name: "Sign-up", url: "https://forms.gle/zDXSw6e4F2QYbLGy9"},
+        {name: "Closed", url: ""},
       ]
     }
   ],
